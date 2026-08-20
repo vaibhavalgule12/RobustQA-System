@@ -2,8 +2,7 @@
 ---
 # RobustQA System
 
-A DistilBERT-based extractive QA baseline
-(Sec 4), plus three of the adaptation methods from Sec 5 —
+A DistilBERT-based extractive QA baseline, plus three of the adaptation methods
 
 | Method | Handout section | File |
 |---|---|---|
