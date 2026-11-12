@@ -4,11 +4,11 @@
 
 A DistilBERT-based extractive QA baseline, plus three of the adaptation methods
 
-| Method | Handout section | File |
-|---|---|---|
-| Robustness via Data Augmentation | 5.3 | `augment.py` |
-| Task Adaptive Fine-Tuning (TAPT) | 5.2 | `model.py` (`use_tapt`) |
-| Domain Adversarial Training | 5.4 | `model.py` (`use_domain_adv`) |
+| Method | File |
+|---|---|
+| Robustness via Data Augmentation | `augment.py` |
+| Task Adaptive Fine-Tuning (TAPT) | `model.py` (`use_tapt`) |
+| Domain Adversarial Training | `model.py` (`use_domain_adv`) |
 
 DistilBERT is the only pretrained transformer used.
 
